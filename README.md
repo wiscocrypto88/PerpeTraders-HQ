@@ -1,5 +1,7 @@
 # The PerpeTraders HQ
 
+**Open it online:** https://wiscocrypto88.github.io/PerpeTraders-HQ/
+
 One page with everything a perps trader needs open during the day:
 
 - The **PerpeTraders Market Clock** (world market hours, live perps ticker, news)
